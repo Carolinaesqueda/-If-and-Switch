@@ -1,0 +1,4 @@
+run:
+Ingrese el precio original del producto: 37
+El precio final con descuento es: $37.0
+BUILD SUCCESSFUL (total time: 8 seconds)

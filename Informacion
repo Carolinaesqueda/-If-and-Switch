@@ -1,0 +1,11 @@
+run:
+=== Informaci�n R�pida ===
+Elige una opci�n:
+1. Artista
+2. Pel�cula
+3. Serie
+4. Canci�n
+5. Videojuego
+3
+Serie: Stranger Things - Serie de ciencia ficci�n ambientada en los 80s.
+BUILD SUCCESSFUL (total time: 8 seconds)

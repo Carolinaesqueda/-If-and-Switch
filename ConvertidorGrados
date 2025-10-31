@@ -1,0 +1,8 @@
+run:
+Ingrese la temperatura en grados Celsius: 180
+Seleccione una opci�n:
+1. Convertir a Fahrenheit
+2. Convertir a Kelvin
+1
+Temperatura en Fahrenheit: 356.0
+BUILD SUCCESSFUL (total time: 21 seconds)

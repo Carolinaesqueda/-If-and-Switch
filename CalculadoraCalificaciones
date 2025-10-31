@@ -1,0 +1,7 @@
+run:
+=== Calculadora de Calificaciones Finales ===
+Ingrese la calificaci�n de los Parciales (0-100): 85
+Ingrese la calificaci�n del Proyecto (0-100): 80
+Ingrese la calificaci�n del Examen Final (0-100): 75
+La calificaci�n final es: 80.5
+BUILD SUCCESSFUL (total time: 18 seconds)

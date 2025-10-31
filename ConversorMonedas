@@ -1,0 +1,16 @@
+run:
+Ingrese la cantidad en pesos mexicanos: 182
+Seleccione la moneda a convertir:
+1. D�lar (USD)
+2. Euro (EUR)
+3. Bath (THB)
+4. Yen (JPY)
+5. Won (KRW)
+6. D�lar Australiano (AUD)
+7. Sol (PEN)
+8. D�lar Canadiense (CAD)
+9. Bol�var (VES)
+10. Peso Argentino (ARS)
+5
+Equivale a: 14000.0 unidades de la moneda seleccionada.
+BUILD SUCCESSFUL (total time: 33 seconds)
